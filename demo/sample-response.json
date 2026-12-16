@@ -1,0 +1,79 @@
+{
+  "id": "demo-8f3c2a1b-4d5e-6789-abcd-0123456789ef",
+  "created_at": "2026-06-19T08:30:00.000000",
+  "prompt_strategy": "AIDA",
+  "campaign_title": "Glow Bottle — Hydrate Smarter Launch Campaign",
+  "positioning_statement": "LuminaCo positions Glow Bottle for students and young professionals with a modern, friendly, and motivating message designed to increase product awareness and online sales.",
+  "social_hook": "Still forgetting to drink water between lectures and meetings? Meet your daily glow.",
+  "social_caption": "Hydrate Smarter. Live Brighter.\n\nGlow Bottle by LuminaCo gently reminds you to stay hydrated with a soft LED pulse—built for busy students and young professionals who want effortless healthy habits.\n\nEnjoy 15% off during launch week.\n\nDiscover it today.",
+  "social_post_short": "Soft LED hydration reminders in a sleek reusable bottle. Get 15% off during launch week.",
+  "sales_email_subject": "Hydrate Smarter. Live Brighter. (15% Launch Discount Inside)",
+  "sales_email_body": "Hi there,\n\nBusy days make it easy to forget the simplest habit: drinking enough water.\n\nMeet Glow Bottle by LuminaCo—a sleek, eco-friendly smart bottle with gentle LED reminders that keep you energized without noisy phone notifications.\n\nClaim 15% off during our first launch week.\n\nDiscover it today,\nThe LuminaCo Team",
+  "product_description": "Glow Bottle is a reusable smart water bottle by LuminaCo crafted for students and young professionals, pairing minimalist design with soft LED hydration reminders.",
+  "ad_headline": "Hydrate Smarter. Live Brighter.",
+  "ad_subheadline": "Smart LED hydration reminders designed for everyday momentum.",
+  "ad_body": "Meet Glow Bottle: your smart, stylish hydration partner with gentle LED reminders. Get 15% off during launch week.",
+  "image_idea": "A sunlit lifestyle product shot of the Glow Bottle centered on a clean minimalist surface with generous sky negative space for headline and CTA overlay.",
+  "image_prompt": "Commercial lifestyle photography of a sleek matte-white reusable smart water bottle with a soft glowing blue LED strip, bright morning sunlight, shallow depth of field, clean natural negative space, no text.",
+  "image_overlay_text": [
+    "Hydrate Smarter. Live Brighter.",
+    "15% launch discount for the first week",
+    "Discover it today"
+  ],
+  "design_direction": "Product-centered hero composition with bright modern wellness lighting, clean sans-serif typography, and high-contrast CTA placement in the lowest-variance sky quadrant.",
+  "color_palette": ["navy", "cyan", "magenta", "white"],
+  "font_family": "modern",
+  "text_alignment": "left",
+  "headline_color": "#0f172a",
+  "body_color": "#334155",
+  "accent_color": "#06b6d4",
+  "video_storyboard": [
+    "Scene 1: Open on a busy student desk with a gentle LED pulse illuminating the Glow Bottle.",
+    "Scene 2: Smooth slow-motion tracking shot highlighting the matte finish and glowing reminder ring.",
+    "Scene 3: Transition to bright outdoor lifestyle shot reinforcing daily wellness and eco-friendly reuse.",
+    "Scene 4: End card featuring LuminaCo branding, 15% launch offer, and 'Discover it today' CTA."
+  ],
+  "video_generation_prompts": [
+    "A continuous cinematic slider tracking shot of a sleek white smart water bottle with a glowing cyan LED strip on a sunlit desk, crisp morning light.",
+    "A slow macro panning camera shot gliding around the minimalist reusable bottle detailing premium matte texture and glowing hydration indicator."
+  ],
+  "hashtags": [
+    "#GlowBottle",
+    "#LuminaCo",
+    "#SmartHydration",
+    "#HealthyHabits",
+    "#EcoFriendly"
+  ],
+  "call_to_action": "Discover it today",
+  "content_calendar": [
+    "Day 1: Launch reveal post introducing Glow Bottle with AIDA hook and 15% discount.",
+    "Day 2: Benefit spotlight Reel demonstrating the gentle LED reminder during study sessions.",
+    "Day 3: Final launch-week CTA reminder highlighting eco-friendly daily habit support."
+  ],
+  "evaluation": {
+    "relevance": 92,
+    "creativity": 88,
+    "clarity": 91,
+    "brand_fit": 90,
+    "conversion_potential": 89,
+    "ethical_safety": 95,
+    "overall": 91
+  },
+  "research_notes": {
+    "generation_approach": "Structured prompting with the AIDA marketing framework and deterministic Goal/Tone guardrails.",
+    "persuasion_framework": "AIDA: Attention, Interest, Desire, Action",
+    "why_this_should_work": "Pairs an immediate relatable daily friction point with a clear visual benefit and time-bound launch incentive.",
+    "testing_recommendation": "Compare AIDA against PAS and Benefit-Focused variants using human 1-5 ratings alongside AI scores.",
+    "risks_and_limitations": "AI-generated claims and launch offer terms should be verified by a human marketer prior to publication."
+  },
+  "improvement_tips": [
+    "Add verified customer testimonials once early adopters test the bottle.",
+    "A/B test 'Discover it today' against 'Claim 15% Off' on Instagram Stories."
+  ],
+  "creative_assets": {
+    "square_ad_url": "/generated/demo_square.png",
+    "portrait_post_url": "/generated/demo_portrait.png",
+    "video_url": "/generated/demo_video.mp4"
+  },
+  "generated_by": "gemini-2.5-flash"
+}
